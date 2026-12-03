@@ -1,0 +1,21 @@
+problem,method,converged,iterations,ode_evals,residual_norm,initial_unknown,conv_order,solve_bvp_err,exact_err,status_msg
+Bratu (lambda=2.0),Single Shooting (Secant),True,5,4800,5.486032635115823e-11,1.2482175178041957,1.5720830636664207,5.486032631781096e-11,5.486032635115823e-11,Converged within tolerance.
+Bratu (lambda=2.0),Single Shooting (FD-Newton),True,4,9600,8.430756093247282e-16,1.2482175177154222,1.9942482616257502,2.561151291047281e-11,2.5647095558412047e-11,Converged within tolerance.
+Bratu (lambda=2.0),Single Shooting (Variational Newton),True,4,6400,4.701100619897147e-16,1.2482175177154229,1.994141843134279,2.5611235354716655e-11,2.564681800265589e-11,Converged within tolerance.
+Bratu (lambda=2.0),"Multiple Shooting (M=20, variational)",True,3,4800,5.092701299621692e-12,1.2482175177028274,2.0023035006529577,3.0077440538178735e-11,3.0113189719571665e-11,Converged within tolerance.
+"Radiative Fin (Nc=1.5, Nr=0.8)",Single Shooting (Secant),True,6,5600,3.955271873912203e-12,-1.1132835152998939,1.5681686723604875,2.4914958984822988e-11,,Converged within tolerance.
+"Radiative Fin (Nc=1.5, Nr=0.8)",Single Shooting (FD-Newton),True,5,12000,4.856570874622879e-13,-1.1132835153010434,1.9811367243558986,2.3347546118657192e-11,,Converged within tolerance.
+"Radiative Fin (Nc=1.5, Nr=0.8)",Single Shooting (Variational Newton),True,5,8000,4.2257647034360524e-13,-1.1132835153010652,1.9993611898188517,2.333333526394199e-11,,Converged within tolerance.
+"Radiative Fin (Nc=1.5, Nr=0.8)","Multiple Shooting (M=20, variational)",True,3,4800,5.477938111553728e-11,-1.1132835152141218,1.993788798515546,8.760725478396125e-11,,Converged within tolerance.
+"Falkner-Skan Blasius (beta=0.0, eta_inf=8)",Single Shooting (Secant),True,6,11200,2.6645352591003757e-15,0.46959998844636414,1.728010707659404,6.300937549497121e-10,,Converged within tolerance.
+"Falkner-Skan Blasius (beta=0.0, eta_inf=8)",Single Shooting (FD-Newton),True,4,19200,8.881784197001252e-16,0.4695999884463671,2.0013876330062947,6.301048571799583e-10,,Converged within tolerance.
+"Falkner-Skan Blasius (beta=0.0, eta_inf=8)",Single Shooting (Variational Newton),True,4,12800,6.661338147750939e-16,0.4695999884463667,2.001151385755915,6.301030808231189e-10,,Converged within tolerance.
+"Falkner-Skan Blasius (beta=0.0, eta_inf=8)","Multiple Shooting (M=20, variational)",True,3,9600,4.4028089454395165e-13,0.4695999884464369,2.0604409257505303,6.307017130779968e-10,,Converged within tolerance.
+Troesch (mu=3.0),Single Shooting (Secant),False,1,2323,inf,,,,,Initial guess s1=0.5 failed: Trajectory blew up at x=0.933333 (stage k3).
+Troesch (mu=3.0),Single Shooting (FD-Newton),True,5,18000,6.661338147750939e-16,0.2556042159728018,1.9985094026610306,8.550100627502388e-10,,Converged within tolerance.
+Troesch (mu=3.0),Single Shooting (Variational Newton),True,5,12000,6.661338147750939e-16,0.2556042159728018,1.9996449216555823,8.550100627502388e-10,,Converged within tolerance.
+Troesch (mu=3.0),"Multiple Shooting (M=20, variational)",True,6,16800,1.647681414650462e-15,0.2556042159728019,1.28669837030916,8.550097296833314e-10,,Converged within tolerance.
+Troesch Stiff (mu=5.0),Single Shooting (Secant),False,0,1406,inf,,,,,Initial guess s0=0.1 failed: Trajectory blew up at x=0.8775 (stage k2).
+Troesch Stiff (mu=5.0),Single Shooting (FD-Newton),False,0,1406,inf,,,,,Initial integration failed at s=[0.1]: Trajectory blew up at x=0.8775 (stage k2).
+Troesch Stiff (mu=5.0),Single Shooting (Variational Newton),False,0,1404,inf,,,,,Initial integration failed at s=[0.1]: Trajectory blew up at x=0.875 (stage k4).
+Troesch Stiff (mu=5.0),"Multiple Shooting (M=20, variational)",True,10,48000,4.291559439656785e-15,0.045750464344461006,1.0559415156080705,7.104476495989331e-08,,Converged within tolerance.
